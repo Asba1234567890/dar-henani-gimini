@@ -84,6 +84,9 @@ const en = {
     invalidCredentials: "Invalid username or password.",
     disabledAccount: "This account has been disabled. Contact your administrator.",
     locked: "Too many failed attempts. Try again in {minutes} minute(s).",
+    cookiesBlocked:
+      "Sign-in succeeded, but your browser blocked session cookies inside this embedded preview. Open the app directly in a full browser tab to continue.",
+    openInBrowser: "Open app in full browser",
   },
   dashboard: {
     title: "Dashboard",

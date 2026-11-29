@@ -9,6 +9,8 @@ const PUBLIC_PATHS = [
   "/apple-touch-icon.png",
   "/api/auth/clear-session",
   "/api/auth/firebase",
+  "/api/auth/login",
+  "/api/auth/session",
 ];
 
 function isPublicPath(pathname: string) {

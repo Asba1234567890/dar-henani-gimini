@@ -21,6 +21,7 @@ export function getSessionCookieOptions(isHttps: boolean) {
     httpOnly: true,
     secure,
     sameSite: (secure ? "none" : "lax") as "none" | "lax",
+    ...(secure ? { partitioned: true } : {}),
     path: "/",
     maxAge: SESSION_TTL_SECONDS,
   };
